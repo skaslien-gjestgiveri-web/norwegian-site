@@ -706,11 +706,16 @@ footer a:hover {
     }
 
     .section h2 {
-        font-size: 2rem;
+        font-size: min(2rem, 7.2vw);
     }
 
     .facts-grid {
-        grid-template-columns: 1fr;
+        grid-template-columns: minmax(0, 1fr);
+    }
+
+    .fact-card {
+        overflow-wrap: break-word;
+        hyphens: auto;
     }
 
     .property-grid {
@@ -805,6 +810,27 @@ footer a:hover {
     font-size: 0.85rem;
     margin-bottom: 0.15rem;
     line-height: 1.3;
+}
+
+/* Financials table */
+.financials-table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-bottom: 1.5rem;
+}
+
+.financials-table th,
+.financials-table td {
+    padding: 0.5rem 0 0.5rem 0.5rem;
+    border-bottom: 1px solid var(--light-gray);
+    text-align: right;
+    white-space: nowrap;
+}
+
+.financials-table th:first-child {
+    padding-left: 0;
+    text-align: left;
+    white-space: normal;
 }
 
 /* Image lightbox */
